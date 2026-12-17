@@ -1,0 +1,1 @@
+{"name":"interview-studio","private":true,"type":"module","engines":{"node":"22.x"},"scripts":{"test":"node --test verify.test.js"}}
